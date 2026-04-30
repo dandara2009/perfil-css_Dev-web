@@ -1,0 +1,16 @@
+
+:root{
+    --a:rgb(194, 173, 177);
+    --b: white;
+}
+body {
+    background-color: var(--a);
+    font-family: Arial, sans-serif;
+    color: var(--b)
+}
+
+img {
+    width: 150px;
+    height: auto;
+    margin: 0 auto;
+}
